@@ -11,8 +11,6 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
-      - key: CLIENT_URL
-        sync: false
       - key: VITE_API_URL
         value: /api
       - key: VITE_GOOGLE_CLIENT_ID
@@ -24,10 +22,6 @@ services:
       - key: JWT_EXPIRES_IN
         value: 7d
       - key: GOOGLE_CLIENT_ID
-        sync: false
-      - key: YOUTUBE_API_KEY
-        sync: false
-      - key: CHROMA_URL
         sync: false
       - key: NVIDIA_API_KEY
         sync: false
